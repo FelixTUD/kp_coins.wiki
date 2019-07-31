@@ -4,9 +4,9 @@
 
 
 ## Beschreibung der Netzwerkarchitekturen:
-- [Encoder Decoder Modell](www.google.de)
-- [Simples RNN Modell](www.google.de)
-- [CNN Modell](www.google.de)
+- [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell)
+- [Simples RNN Modell](https://github.com/FelixTUD/kp_coins/wiki/Simples-RNN-Modell)
+- [CNN Modell](https://github.com/FelixTUD/kp_coins/wiki/CNN-Modell)
 
 ## Ergebnisse der Netzwerkarchitekturen:
 
