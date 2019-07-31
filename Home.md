@@ -20,7 +20,7 @@
 - Klassifizierung der Zeitsequenz 
 
 #### Ergebnisse der Modelle:
-- [Encoder Decoder Modell](www.google.de)
+- [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-No-Windows-Ergebnisse)
 - [Simples RNN Modell](www.google.de)
 
 ### **Mit** Aufteilung der Eingabe in windows
