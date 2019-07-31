@@ -7,7 +7,7 @@ Hier sind alle preprocessing Schritte aufgeführt:
 
 ### Downsampling der Zeitreihe:
 - parametrisiert durch -s (--shrink) (s >= 1, Ganzzahl)
-- dadurch wird nur jeder n-te Wert verwendet
+- dadurch wird nur jeder s-te Wert verwendet
 
 ### Normalisierung der Daten:
 - Normalisierung aller Samples einzeln auf die Range [-1, 1]
