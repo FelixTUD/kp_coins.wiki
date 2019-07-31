@@ -5,7 +5,7 @@
 
 ## Ergebnisse der Netzwerkarchitekturen:
 
-### Ohne Aufteilung der Eingabe in windows
+### **Ohne** Aufteilung der Eingabe in windows
 
 Input:
 - die **gesamte** Zeitsequenz nach dem Preprocessing
@@ -13,3 +13,21 @@ Input:
 Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
+
+- [Encoder Decoder Modell](www.google.de)
+- [Simples RNN Modell](www.google.de)
+- [CNN Modell](www.google.de)
+
+### **Mit** Aufteilung der Eingabe in windows
+
+Input:
+- Zeitsequenzstücke der Länge n 
+
+Erwartete Ausgabe:
+- Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
+- Klassifizierung der Zeitsequenz 
+
+- [Encoder Decoder Modell](www.google.de)
+- [Simples RNN Modell](www.google.de)
+- [CNN Modell](www.google.de)
+
