@@ -23,6 +23,8 @@
 - [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-No-Windows-Ergebnisse)
 - [Simples RNN Modell](https://github.com/FelixTUD/kp_coins/wiki/Simples-RNN-Modell-No-Windows-Ergebnisse)
 
+***
+
 ### **Mit** Aufteilung der Eingabe in windows
 
 #### Input:
