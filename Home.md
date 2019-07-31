@@ -1,3 +1,8 @@
+## Generelles
+
+- [Preprocessing](https://github.com/FelixTUD/kp_coins/wiki/Preprocessing)
+
+
 ## Beschreibung der Netzwerkarchitekturen:
 - [Encoder Decoder Modell](www.google.de)
 - [Simples RNN Modell](www.google.de)
