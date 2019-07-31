@@ -26,7 +26,7 @@
 ### **Mit** Aufteilung der Eingabe in windows
 
 #### Input:
-- Zeitsequenzstücke der Länge n 
+- Zeitsequenzstücke der Länge -ws (--window_size)
 
 #### Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
