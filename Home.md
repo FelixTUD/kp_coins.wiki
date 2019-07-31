@@ -1,0 +1,15 @@
+## Beschreibung der Netzwerkarchitekturen:
+- [Encoder Decoder Modell](www.google.de)
+- [Simples RNN Modell](www.google.de)
+- [CNN Modell](www.google.de)
+
+## Ergebnisse der Netzwerkarchitekturen:
+
+### Ohne Aufteilung der Eingabe in windows
+
+Input:
+- die **gesamte** Zeitsequenz nach dem Preprocessing
+
+Erwartete Ausgabe:
+- Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
+- Klassifizierung der Zeitsequenz 
