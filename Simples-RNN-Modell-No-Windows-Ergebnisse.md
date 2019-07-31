@@ -1,1 +1,19 @@
-ToDo
+### Parameter
+- Learning Rate: 0.002
+- dB Threshold: 2
+- Encoder hidden dim: 100
+- Predictor Dense Layer dim: 100
+- Shrink: 16
+- Epochen: 200
+- Batch size: 96
+- Seed: 3873906222 (bester Run)
+
+### Overview von 3 Runs:
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/simple_rnn_training_overview.png)
+
+### Bester Run:
+- Bei Epoche 191:
+    - training accuracy: 98.2%
+    - validation accuracy: 84.1%
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne.png)
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/confusion.png)
