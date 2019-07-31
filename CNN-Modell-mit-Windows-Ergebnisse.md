@@ -12,7 +12,7 @@
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/cnn_training_overview.png)
 
 ### Bester Run (rot):
-[Link](https://github.com/FelixTUD/kp_coins/tree/master/metrics_best_runs/enc_dec) zu den Ergebissen.
+[Link](https://github.com/FelixTUD/kp_coins/tree/master/metrics_best_runs/cnn) zu den Ergebissen.
 - Bei Epoche 189:
     - training accuracy: 85.71%
     - validation accuracy: 90.02%
