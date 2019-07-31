@@ -35,5 +35,5 @@
 #### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](www.google.de) (ToDo)
 - [Simples RNN Modell](www.google.de) (ToDo)
-- [CNN Modell](www.google.de)
+- [CNN Modell](www.google.de) (ToDo)
 
