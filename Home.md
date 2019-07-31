@@ -12,24 +12,23 @@
 
 ### **Ohne** Aufteilung der Eingabe in windows
 
-Input:
+#### Input:
 - die **gesamte** Zeitsequenz nach dem Preprocessing
 
-Erwartete Ausgabe:
+#### Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
 #### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](www.google.de)
 - [Simples RNN Modell](www.google.de)
-- [CNN Modell](www.google.de)
 
 ### **Mit** Aufteilung der Eingabe in windows
 
-Input:
+#### Input:
 - Zeitsequenzstücke der Länge n 
 
-Erwartete Ausgabe:
+#### Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
