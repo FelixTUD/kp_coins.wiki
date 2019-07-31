@@ -6,7 +6,7 @@
 - Shrink: 16
 - Epochen: 200
 - Batch size: 96
-- Seed: 3873906479
+- Seed: 3873906479 (bester Run)
 
 ### Overview von 3 Runs:
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/enc_dec_training_overview.png)
