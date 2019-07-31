@@ -1,0 +1,17 @@
+### Parameter
+- Learning Rate: 0.002
+- dB Threshold: 2
+- Encoder Decoder hidden dim: 100
+- Predictor Dense Layer dim: 100
+- Shrink: 16
+- Epochen: 200
+
+### Overview von 3 Runs:
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/enc_dec_training_overview.png)
+
+### Bester Run:
+- Bei Epoche 116:
+    - training accuracy: 98.9%
+    - validation accuracy: 84.63%
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/enc_dec/tsne.png)
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/enc_dec/confusion.png)
