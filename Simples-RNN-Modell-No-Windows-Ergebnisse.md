@@ -11,7 +11,7 @@
 ### Overview von 3 Runs:
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/simple_rnn_training_overview.png)
 
-### Bester Run:
+### Bester Run (grün):
 [Link](https://github.com/FelixTUD/kp_coins/tree/master/metrics_best_runs/simple_rnn) zu den Ergebissen.
 - Bei Epoche 191:
     - training accuracy: 98.2%
