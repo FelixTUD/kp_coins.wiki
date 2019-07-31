@@ -1,1 +1,1 @@
-ToDo
+Siehe Encoder Decoder Modell nur ohne den Decoder Teil.
