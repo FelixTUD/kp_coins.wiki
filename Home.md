@@ -14,6 +14,7 @@ Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
+#### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](www.google.de)
 - [Simples RNN Modell](www.google.de)
 - [CNN Modell](www.google.de)
@@ -27,6 +28,7 @@ Erwartete Ausgabe:
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
+#### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](www.google.de)
 - [Simples RNN Modell](www.google.de)
 - [CNN Modell](www.google.de)
