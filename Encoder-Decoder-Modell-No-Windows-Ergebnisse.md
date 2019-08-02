@@ -19,3 +19,8 @@
     - validation accuracy: 84.63%
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/enc_dec/tsne.png)
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/enc_dec/confusion.png)
+
+#### TSNE Perplexity Vergleich:
+Perplexity=10
+Perplexity=10
+Perplexity=10
