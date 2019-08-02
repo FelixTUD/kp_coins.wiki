@@ -9,6 +9,12 @@
 - Validation split: 0.2
 - Seed: 3873906222 (bester Run)
 
+**Befehl zum Erstellen der Statistik:**
+
+```
+python3 new_torch_coin.py -p coin_data/data.hdf5 -m metrics --val_split 0.2 --save metrics_best_runs/simple_rnn -a simple_rnn --top_db 2 -s 16 --no_state_dict -w metrics_best_runs/simple_rnn/0191.model --seed 387390622
+```
+
 ### Overview von 3 Runs:
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/simple_rnn_training_overview.png)
 
