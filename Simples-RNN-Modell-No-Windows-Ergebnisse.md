@@ -37,7 +37,7 @@ Perplexity=70
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_70.png)
 Perplexity=80
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_80.png)
-Perplexity=90Ï
+Perplexity=90
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_90.png)
 Perplexity=100
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_100.png)
