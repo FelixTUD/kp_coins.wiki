@@ -17,3 +17,4 @@
 - Bei Epoche 189:
     - training accuracy: 85.71%
     - validation accuracy: 90.02%
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn/confusion.png)
