@@ -19,3 +19,31 @@
     - validation accuracy: 84.1%
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne.png)
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/confusion.png)
+
+#### TSNE Perplexity Vergleich:
+Perplexity=10
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_10.png)
+Perplexity=20
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_20.png)
+Perplexity=30
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_30.png)
+Perplexity=40
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_40.png)
+Perplexity=50
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_50.png)
+Perplexity=60
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_60.png)
+Perplexity=70
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_70.png)
+Perplexity=80
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_80.png)
+Perplexity=90Ï
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_90.png)
+Perplexity=100
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_100.png)
+Perplexity=110
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_110.png)
+Perplexity=120
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_120.png)
+Perplexity=130
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/simple_rnn/tsne_130.png)
