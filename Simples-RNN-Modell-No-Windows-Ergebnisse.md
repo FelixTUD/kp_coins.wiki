@@ -12,7 +12,7 @@
 **Befehl zum Erstellen der Statistik:**
 
 ```
-python3 new_torch_coin.py -p coin_data/data.hdf5 -m metrics --val_split 0.2 --save metrics_best_runs/simple_rnn -a simple_rnn --top_db 2 -s 16 --no_state_dict -w metrics_best_runs/simple_rnn/0191.model --seed 387390622
+python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/simple_rnn -a simple_rnn --top_db 2 -s 16 --no_state_dict -w metrics_best_runs/simple_rnn/0191.model --seed 387390622
 ```
 
 ### Overview von 3 Runs:
