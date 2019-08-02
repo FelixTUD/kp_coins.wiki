@@ -6,6 +6,7 @@
 - Shrink: 16
 - Epochen: 200
 - Batch size: 96
+- Validation split: 0.2
 - Seed: 3873906222 (bester Run)
 
 ### Overview von 3 Runs:
