@@ -10,6 +10,9 @@
 
 ## Ergebnisse der Netzwerkarchitekturen:
 
+### Box Plot
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/box_plot.png)
+
 ### **Ohne** Aufteilung der Eingabe in windows
 
 #### Input:
