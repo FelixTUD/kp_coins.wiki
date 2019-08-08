@@ -38,3 +38,6 @@ Hier sind alle preprocessing Schritte aufgeführt:
 - Jede Zeitreihe eines Coins besteht aus mehreren Windows
 - Diese Windows werden zusammen in einem der beiden Sets gehalten
     - Dadurch wird ein Bias im Validierungsset verhindert
+- Ablauf:
+    - 1) Aufteilen der Coins in Validatioon/Trainings Set
+    - 2) Zuordnung **aller** Windows eines Coins zum in 1) zugewiesenen Set
