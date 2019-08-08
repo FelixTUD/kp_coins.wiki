@@ -11,6 +11,8 @@ Hier sind alle preprocessing Schritte aufgeführt:
 
 ### Normalisierung der Daten:
 - Normalisierung aller Samples einzeln auf die Range [-1, 1]
+- Wenn Windows verwendet werden:
+    - Normalisierung der Windows einzeln
 
 ### Zerschneiden in Windows:
 - nur für wenn mit Parameter --use_windows gefordert oder implizit durch Nutzung der CNN Architektur
@@ -27,3 +29,12 @@ Hier sind alle preprocessing Schritte aufgeführt:
 2. Schrinken
 3. Normalisieren 
 4. Aufteilen in Windows (Optional)
+
+### Aufteilung des Datensatzes in Training/Validation Set:
+#### Ohne Windows:
+- Einfache prozentuale Zuordnung aller Zeitreihen zu einem der beiden Sets
+
+#### Mit Windows:
+- Jede Zeitreihe eines Coins besteht aus mehreren Windows
+- Diese Windows werden zusammen in einem der beiden Sets gehalten
+    - Dadurch wird ein Bias im Validierungsset verhindert
