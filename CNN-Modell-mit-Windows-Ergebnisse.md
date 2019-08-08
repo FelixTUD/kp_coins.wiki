@@ -16,7 +16,7 @@ python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save me
 ### Overview von 3 Runs:
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/cnn_training_overview.png)
 
-### Bester Run (rot):
+### Bester Run:
 [Link](https://github.com/FelixTUD/kp_coins/tree/master/metrics_best_runs/cnn) zu den Ergebnissen.
 - Bei Epoche 183:
     - training accuracy: 99.82%
