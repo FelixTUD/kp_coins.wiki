@@ -40,4 +40,4 @@ Hier sind alle preprocessing Schritte aufgeführt:
     - Dadurch wird ein Bias im Validierungsset verhindert
 - Ablauf:
     - 1) Aufteilen der Coins in Validatioon/Trainings Set
-    - 2) Zuordnung **aller** Windows eines Coins zum in 1) zugewiesenen Set
+    - 2) Zuordnung **aller** Windows eines Coins zum in a) zugewiesenen Set
