@@ -14,6 +14,10 @@
 - Jede Methode wurde 20 mal ausgeführt
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/box_plot.png)
 
+- Enc Dec und Simple RNN sind Runs ohne die Verwendung von Windows (alle anderen Runs mit Windows)
+- 1024/4096 sind Window Sizes
+- s1/s4 ist der Shrink Faktor
+
 ### **Ohne** Aufteilung der Eingabe in windows
 
 #### Input:
