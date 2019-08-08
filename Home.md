@@ -42,6 +42,10 @@
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
+### Zusätzliche Validierungsmethode nach window majority:
+- Alle Windows eines Coins werden nacheinander predicted
+- Die Mehrheit der Votes wird dann mit der Ground-Truth verglichen
+
 #### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-Windowed-Ergebnisse)
 - [Simples RNN Modell](https://github.com/FelixTUD/kp_coins/wiki/Simples-RNN-Modell-mit-Windows-Ergebnisse)
