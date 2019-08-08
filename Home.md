@@ -44,6 +44,6 @@
 
 #### Ergebnisse der Modelle:
 - [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-Windowed-Ergebnisse)
-- [Simples RNN Modell](www.google.de) (ToDo)
+- [Simples RNN Modell](https://github.com/FelixTUD/kp_coins/wiki/Simples-RNN-Modell-mit-Windows-Ergebnisse)
 - [CNN Modell](https://github.com/FelixTUD/kp_coins/wiki/CNN-Modell-mit-Windows-Ergebnisse)
 
