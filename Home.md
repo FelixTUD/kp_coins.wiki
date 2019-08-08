@@ -39,7 +39,7 @@
 - Klassifizierung der Zeitsequenz 
 
 #### Ergebnisse der Modelle:
-- [Encoder Decoder Modell](www.google.de) (ToDo)
+- [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-Windowed-Ergebnisse)
 - [Simples RNN Modell](www.google.de) (ToDo)
 - [CNN Modell](https://github.com/FelixTUD/kp_coins/wiki/CNN-Modell-mit-Windows-Ergebnisse)
 
