@@ -42,7 +42,7 @@
 - Rekonstruktion der Zeitsequenz (nur bei Encoder Decoder Modell)
 - Klassifizierung der Zeitsequenz 
 
-### Zusätzliche Validierungsmethode nach window majority:
+#### Zusätzliche Validierungsmethode nach window majority:
 - Alle Windows eines Coins werden nacheinander predicted
 - Die Mehrheit der Votes wird dann mit der Ground-Truth verglichen
 
