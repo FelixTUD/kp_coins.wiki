@@ -50,4 +50,4 @@
 - [Encoder Decoder Modell](https://github.com/FelixTUD/kp_coins/wiki/Encoder-Decoder-Modell-Windowed-Ergebnisse)
 - [Simples RNN Modell](https://github.com/FelixTUD/kp_coins/wiki/Simples-RNN-Modell-mit-Windows-Ergebnisse)
 - [CNN Modell](https://github.com/FelixTUD/kp_coins/wiki/CNN-Modell-mit-Windows-Ergebnisse)
-
+- [CNN Autoencoder Modell](https://github.com/FelixTUD/kp_coins/wiki/CNN-Autoencoder-mit-Windows-Ergebnisse)
