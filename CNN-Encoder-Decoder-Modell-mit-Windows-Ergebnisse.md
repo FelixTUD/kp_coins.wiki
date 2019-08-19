@@ -11,7 +11,7 @@
 
 **Befehl zum Erstellen der Statistik:**
 ```
-python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/cnn -a cnn_enc_dec --top_db 2 -s 1 --no_state_dict -w metrics_best_runs/cnn_enc_dec/0087.model --seed 775734927 
+python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/cnn_enc_dec -a cnn_enc_dec --top_db 2 -s 1 --no_state_dict -w metrics_best_runs/cnn_enc_dec/0087.model --seed 775734927 
 ```
 ### Overview von 3 Runs:
 ![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/cnn_enc_dec_training_overview.png)
