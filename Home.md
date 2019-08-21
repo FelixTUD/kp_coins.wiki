@@ -18,6 +18,10 @@
 - 1024/4096 sind Window Sizes
 - s1/s4 ist der Shrink Faktor
 
+#### Vocoder
+
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/box_plot_vocoder.png)
+
 ### **Ohne** Aufteilung der Eingabe in windows
 
 #### Input:
