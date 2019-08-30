@@ -34,6 +34,8 @@ Hier sind alle preprocessing Schritte aufgeführt:
 #### Ohne Windows:
 - Einfache prozentuale Zuordnung aller Zeitreihen zu einem der beiden Sets
 
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/Split%20Approaches/Normal%20Approach.png)
+
 #### Mit Windows:
 - Jede Zeitreihe eines Coins besteht aus mehreren Windows
 - Diese Windows werden zusammen in einem der beiden Sets gehalten
@@ -41,3 +43,5 @@ Hier sind alle preprocessing Schritte aufgeführt:
 - Ablauf:
     - 1) Aufteilen der Coins in Validation/Trainings Set
     - 2) Zuordnung **aller** Windows eines Coins zum in a) zugewiesenen Set
+
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/Split%20Approaches/Windowed%20Approach.png)
