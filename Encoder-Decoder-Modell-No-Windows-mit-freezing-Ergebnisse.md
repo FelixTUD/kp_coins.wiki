@@ -7,6 +7,7 @@
 - Epochen: 200
 - Batch size: 96
 - Validation split: 0.2
+- Freeze
 - Seed: 571279826 (bester Run)
 
 **Befehl zum Erstellen der Statistik:**
