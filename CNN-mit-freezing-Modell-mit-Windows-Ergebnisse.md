@@ -25,7 +25,10 @@ python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save me
     - training accuracy: 90,22%
     - validation accuracy: 89,04%
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn_enc_dec_freezed/tsne.png)
-![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn_enc_dec_freezed/confusion.png)
+#### Confusion matrix klassisch
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn_enc_dec_freezed/confusion_classic.png)
+#### Confusion matrix window majority vote
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn_enc_dec_freezed/confusion_window_majority.png)
 
 #### TSNE Perplexity Vergleich:
 Perplexity=10
