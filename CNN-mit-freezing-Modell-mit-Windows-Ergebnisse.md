@@ -11,6 +11,8 @@
 - Freeze
 - Seed: 3526374173 (bester Run)
 
+- Latent Space Größe: 256
+
 **Befehl zum Erstellen der Statistik:**
 ```
 python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/cnn_enc_dec_freezed -a cnn_enc_dec --top_db 2 -s 1 --no_state_dict -fc_hd 100 --autoencoder_weights metrics_best_runs/cnn_enc_dec_freezed/0094.autoencoder.model --predictor_weights metrics_best_runs/cnn_enc_dec_freezed/0094.predictor.model --freeze --seed 3526374173
