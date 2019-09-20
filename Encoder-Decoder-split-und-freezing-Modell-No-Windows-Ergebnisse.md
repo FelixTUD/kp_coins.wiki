@@ -13,7 +13,7 @@
 
 **Befehl zum Erstellen der Statistik:**
 ```
-python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/enc_dec_freezed -a enc_dec --top_db 2 -s 16 --no_state_dict --autoencoder_weights metrics_best_runs/enc_dec_split_freezed/0171.autoencoder.model --predictor_weights metrics_best_runs/enc_dec_split_freezed/0171.predictor.model --freeze --seed 2519762617
+python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save metrics_best_runs/enc_dec_split_freezed -a enc_dec --top_db 2 -s 16 --no_state_dict --autoencoder_weights metrics_best_runs/enc_dec_split_freezed/0171.autoencoder.model --predictor_weights metrics_best_runs/enc_dec_split_freezed/0171.predictor.model --freeze --seed 2519762617
 ```
 
 ### Overview von 3 Runs:
