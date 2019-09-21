@@ -1,3 +1,6 @@
+## Der Bug:
+
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn_enc_dec_freezed_buggy/reconstruction.png)
 ### Parameter
 - Learning Rate: 0.002
 - dB Threshold: 2
