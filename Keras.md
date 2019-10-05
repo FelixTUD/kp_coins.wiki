@@ -118,6 +118,8 @@ Epoch 30/30
 544/544 [==============================] - 16s 29ms/step - loss: 1.4474 - acc: 0.4563 - val_loss: 1.7215 - val_acc: 0.3432
 ```
 
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/TSNE_1024_100.png)
+
 ws: 2048, hs: 256
 ```
 __________________________________________________________________________________________________
@@ -237,3 +239,5 @@ Epoch 29/30
 Epoch 30/30
 255/255 [==============================] - 21s 82ms/step - loss: 1.3746 - acc: 0.4902 - val_loss: 1.6956 - val_acc: 0.4012
 ```
+
+![](https://github.com/FelixTUD/kp_coins/blob/master/wiki_images/TSNE_2048_256.png)
