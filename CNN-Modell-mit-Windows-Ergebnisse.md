@@ -26,6 +26,9 @@ python3 new_torch_coin.py -p <path_to_data> -m metrics --val_split 0.2 --save me
 #### Confusion matrix window majority vote
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn/confusion_window_majority.png)
 
+#### PCA:
+![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn/pca.png)
+
 #### TSNE Perplexity Vergleich:
 Perplexity=10
 ![](https://github.com/FelixTUD/kp_coins/blob/master/metrics_best_runs/cnn/tsne_10.png)
